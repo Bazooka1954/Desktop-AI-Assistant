@@ -17,6 +17,7 @@ def Text_to_Speech(text: str, rate: int = 175, volume: float = 1.0):
 
     voices = engine.getProperty("voices")
 
+    # Pick voice index 1 (usually female) if available, else fall back to 0
     voice_index = 1 if len(voices) > 1 else 0
     engine.setProperty("voice", voices[voice_index].id)
 
